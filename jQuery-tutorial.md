@@ -143,3 +143,63 @@ $('#my-input').focus((e) => { e.stopPropagation(); });
 $('#my-checkbox').change((e) => { ... });
 $('#my-textarea').blur((e) => { ... });
 ```
+
+## Best practices
+- CACHE YOUR SELECTORS IN VARIABLES
+```js
+// Stores the live DOM element inside of a variable
+var elem = $('#elem');
+
+// Set's an element's title attribute using its current text
+elem.attr('title', elem.text());
+
+// Set's an element's text color to red
+elem.css({ color: 'red' });
+
+// Makes the element fade out
+elem.fadeOut();
+
+// Chaining
+elem.attr('title', elem.text()).css({ color: 'red' }).fadeOut();
+```
+- APPEND ONCE
+```js
+// Dynamically building an unordered list from an array
+const names = ['Greg', 'Peter', 'Kyle', 'Danny', 'Mark'];
+const peopleList = $("ul.people");
+let peopleItems = '';
+names.forEach((name, index) => {
+  peopleItems += `<li id="${index}">${value}</li>`;
+});
+peopleList .append(peopleItems);
+```
+- EVENT DELEGATION
+```js
+var list = $('#list');
+list.on('mouseenter', 'li', function (){
+  $(this).text('Click me!');
+});
+list.on('click', 'li', function () {
+  $(this).text('Why did you click me?!');
+});
+```
+- AJAX wrappers nad promises
+```js
+const createPerson = (person) => {
+  return $.ajax({
+    url: '/api/v1/person',
+    type: 'POST',
+    data: person,
+  });
+};
+const profileForm = $('#profile-form');
+profileForm.submit((e) => {
+  e.preventDefault();
+  // retriebe all form data based on attribute "name"
+  const person = profileForm.serialize();
+  createPerson(person).done((data) => {
+    // Updates the UI based the ajax result
+    peopleList.append(`<li>${data.name}</li>`); 
+  });
+});
+```

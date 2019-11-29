@@ -1,3 +1,4 @@
+# Postup pro odevzdání pomocí dragdrop na GitHubu pro SP2
 - Vytvořte si strukturu složek `./www/<XNAME>/sp1` a zdrojové kódy projektu mějte ve složce `sp1`
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2019-2020-ZS
 - Klikněte na `Upload files`
@@ -19,7 +20,7 @@
 
 - Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace mezi vyučujícím a studentem bude probíhat v rámci tohoto Pull requestu.
 
-#### Průběh opravy prací
+## Průběh opravy prací
 - Případné další změny je potřeba dodat stejným způsobem, ale již si nebudete vytvářet nové branche a budete nahrávat nové verze práce přímo do této branche. 
 - Na domovské stránce si vyberte svou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
 

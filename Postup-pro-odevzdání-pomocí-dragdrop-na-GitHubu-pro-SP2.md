@@ -1,0 +1,28 @@
+- Vytvořte si strukturu složek `./www/<XNAME>/sp1` a zdrojové kódy projektu mějte ve složce `sp1`
+- Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2019-2020-ZS
+- Klikněte na `Upload files`
+- Přetáhněte celou složku `www` na nahrávací plochu
+- Ověřte si, že se nahrály všechy potřebné soubory
+- Do `Commit change message` doplňte `<XNAME>-sp2`
+- Do description doplňte odkaz na Vaši aplikaci (eso)
+- Vyberte si možnost `Create a new branch for this commit and start a pull request`
+- Do názvu branche napište `student-<XNAME>`
+
+![image](https://user-images.githubusercontent.com/20724910/69884079-16eb2800-12d7-11ea-96ea-bb562f7eedc8.png)
+
+- Klikněte na `Propose changes`
+- Na další stránce si prohlídněte nahrané soubory
+- V pravém panelu přidejte do `Reviewers` vyučujícího (nvbach91)
+- Dále klikněte na `Create pull request`
+
+![image](https://user-images.githubusercontent.com/20724910/69884226-a5f84000-12d7-11ea-8558-92bd73a41f32.png)
+
+- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace mezi vyučujícím a studentem bude probíhat v rámci tohoto Pull requestu.
+
+#### Průběh opravy prací
+- Případné další změny je potřeba dodat stejným způsobem, ale již si nebudete vytvářet nové branche a budete nahrávat nové verze práce přímo do této branche. 
+- Na domovské stránce si vyberte svou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
+
+![image](https://user-images.githubusercontent.com/20724910/69884416-9cbba300-12d8-11ea-8c61-79940c045b34.png)
+
+![image](https://user-images.githubusercontent.com/20724910/69884453-c5439d00-12d8-11ea-93e7-add757c179bb.png)

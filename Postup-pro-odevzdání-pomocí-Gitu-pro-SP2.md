@@ -1,4 +1,3 @@
-# Postup pro odevzdání pomocí Gitu pro SP2
 - Tento postup předpokládá použití příkazového řádku
 - `<USERNAME>` nahraďte svým GitHub `username`
 - `<XNAME>` nahraďte svým školním `xname`

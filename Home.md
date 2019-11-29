@@ -14,3 +14,5 @@
 - [LAB11 2019-11-29](https://github.com/nvbach91/4IZ268-2019-2020-ZS/wiki/LAB11-2019-11-29)
 - [LAB12 2019-12-06](https://github.com/nvbach91/4IZ268-2019-2020-ZS/wiki/LAB12-2019-12-06)
 - [LAB13 2019-12-13](https://github.com/nvbach91/4IZ268-2019-2020-ZS/wiki/LAB13-2019-12-13)
+- [Pokyny SP1](https://github.com/nvbach91/4IZ268-2019-2020-ZS/wiki/Pokyny-SP1)
+- [Pokyny SP2](https://github.com/nvbach91/4IZ268-2019-2020-ZS/wiki/Pokyny-SP2)

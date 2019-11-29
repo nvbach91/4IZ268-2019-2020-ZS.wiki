@@ -1,0 +1,1 @@
+## Pokyny k odevzdání SP2

@@ -1,5 +1,5 @@
 # Postup pro odevzdání pomocí dragdrop na GitHubu pro SP2
-- Vytvořte si strukturu složek `./www/<XNAME>/sp1` a zdrojové kódy projektu mějte ve složce `sp1`
+- Vytvořte si strukturu složek `./www/<XNAME>/sp2` a zdrojové kódy projektu mějte ve složce `sp2`
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2019-2020-ZS
 - Klikněte na `Upload files`
 - Přetáhněte celou složku `www` na nahrávací plochu

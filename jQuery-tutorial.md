@@ -1,6 +1,6 @@
 - start
 ```js
-$(document).ready(function () {
+$(document).ready(() => {
   // initialize app
   // start scripting
   const someLocalVariable;
@@ -135,7 +135,7 @@ element.toggle();
 ```js
 const button = $('#my-button');
 button.click();                // trigger a click
-button.click(function (e) {}); // bind a click event
+button.click((e) => {}); // bind a click event
 button.off('click');           // unbind a click event
 
 $('#my-form').submit((e) => { e.preventDefault(); });

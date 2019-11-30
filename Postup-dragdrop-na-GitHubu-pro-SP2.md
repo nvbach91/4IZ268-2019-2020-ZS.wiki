@@ -20,8 +20,12 @@
 
 - Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace mezi vyučujícím a studentem bude probíhat v rámci tohoto Pull requestu.
 
-## Průběh opravy prací
-- Případné další změny je potřeba dodat stejným způsobem, ale již si nebudete vytvářet nové branche a budete nahrávat nové verze práce přímo do této branche. 
+## Průběh opravy 
+- Vyučující bude psát komentáře přímo do Vašeho zdrojového kódu v rámci Pull Requestu
+- Sledujte průběh opravy a případně reagujte na podněty vyučujícího
+
+## Dodání opravené verze
+- Případné další změny v projektu je potřeba dodat stejným způsobem, ale již si nebudete vytvářet nové branche a budete nahrávat nové verze práce přímo do této branche. 
 - Na domovské stránce si vyberte svou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
 
 ![image](https://user-images.githubusercontent.com/20724910/69884416-9cbba300-12d8-11ea-8c61-79940c045b34.png)

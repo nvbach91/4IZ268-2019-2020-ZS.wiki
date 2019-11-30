@@ -1,7 +1,8 @@
 # Postup pro odevzdání pomocí Gitu v CMD pro SP2
 - Tento postup předpokládá použití příkazového řádku
-- `<USERNAME>` nahraďte svým GitHub `username`
-- `<XNAME>` nahraďte svým školním `xname`
+- V návodu se vyskytují placeholdery:
+  - `<USERNAME>` nahraďte svým GitHub `username`
+  - `<XNAME>` nahraďte svým školním `xname`
 
 ## Příprava
 - Nainstalujte si Git ve svém PC - https://git-scm.com/downloads

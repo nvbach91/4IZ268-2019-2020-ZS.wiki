@@ -32,4 +32,8 @@
 - Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace mezi vyučujícím a studentem bude probíhat v rámci tohoto Pull requestu.
 
 ## Průběh opravy prací
-- Pro případné další změny a nahrávání dalších verzí projektu je potřeba znova provést `commit` a `push` 
+- Vyučující bude psát komentáře přímo do Vašeho zdrojového kódu v rámci Pull Requestu
+- Sledujte průběh opravy a případně reagujte na podněty vyučujícího
+
+## Dodání opravené verze
+- Pro případné další změny a nahrávání dalších verzí projektu je potřeba znova provést `add`, `commit` a `push` 

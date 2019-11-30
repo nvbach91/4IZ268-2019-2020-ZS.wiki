@@ -98,7 +98,7 @@ map(); not(); slice();
 ```
 - style manipulation https://www.tutorialspoint.com/jquery/jquery-css.htm 
 ```js
-var articles = $('.article');
+const articles = $('.article');
 articles.eq(1).css('color');   // get a css property
 articles.css('color', 'blue'); // set a css property
 articles.css({ color: 'blue', background: 'red' });
@@ -148,7 +148,7 @@ $('#my-textarea').blur((e) => { ... });
 - CACHE YOUR SELECTORS IN VARIABLES
 ```js
 // Stores the live DOM element inside of a variable
-var elem = $('#elem');
+const elem = $('#elem');
 
 // Set's an element's title attribute using its current text
 elem.attr('title', elem.text());
@@ -180,7 +180,7 @@ list.on('mouseenter', 'li', function (){
   $(this).text('Click me!');
 });
 list.on('click', 'li', function () {
-  $(this).text('Why did you click me?!');
+  $(this).text('Why did you click this <li>?!');
 });
 ```
 - AJAX wrappers nad promises

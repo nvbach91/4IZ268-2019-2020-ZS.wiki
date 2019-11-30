@@ -1,4 +1,8 @@
 # Postup pro odevzdání pomocí dragdrop na GitHubu pro SP2
+> `<USERNAME>` nahraďte svým GitHub `username`
+
+> `<XNAME>` nahraďte svým školním `xname`
+
 - Vytvořte si strukturu složek `./www/<XNAME>/sp2` a zdrojové kódy projektu mějte ve složce `sp2`
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2019-2020-ZS
 - Klikněte na `Upload files`

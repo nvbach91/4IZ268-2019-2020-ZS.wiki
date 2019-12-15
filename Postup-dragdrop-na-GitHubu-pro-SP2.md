@@ -36,3 +36,13 @@
 ![image](https://user-images.githubusercontent.com/20724910/69884416-9cbba300-12d8-11ea-8c61-79940c045b34.png)
 
 ![image](https://user-images.githubusercontent.com/20724910/69884453-c5439d00-12d8-11ea-93e7-add757c179bb.png)
+
+## Výmaz existujících souborů v branchi
+1. vyberte svou branch
+1. otevřete soubor, který má být smazán
+1. klikněte na ikonu koše
+1. vyplňte důvod mazání
+1. vyberte možnost `commit directly to the student-<xname> branch`
+1. klikněte na `Commit changes`
+
+![image](https://user-images.githubusercontent.com/20724910/70870967-41f19f00-1f9a-11ea-9e36-b4699d7a39b6.png)

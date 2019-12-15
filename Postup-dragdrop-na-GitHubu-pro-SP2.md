@@ -23,7 +23,7 @@
 
 ![image](https://user-images.githubusercontent.com/20724910/69884226-a5f84000-12d7-11ea-8558-92bd73a41f32.png)
 
-- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace mezi vyučujícím a studentem bude probíhat v rámci tohoto Pull requestu.
+- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull requestu.
 
 ## Průběh opravy 
 - Vyučující bude psát komentáře přímo do Vašeho zdrojového kódu v rámci Pull Requestu

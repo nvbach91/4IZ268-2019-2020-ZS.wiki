@@ -30,11 +30,11 @@
 
 ![image](https://user-images.githubusercontent.com/20724910/69883406-5fedad00-12d4-11ea-94ca-b64aaac9bb1d.png)
 
-- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace mezi vyučujícím a studentem bude probíhat v rámci tohoto Pull requestu.
+- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull requestu.
 
 ## Průběh opravy prací
-- Vyučující bude psát komentáře přímo do Vašeho zdrojového kódu v rámci Pull Requestu
-- Sledujte průběh opravy a případně reagujte na podněty vyučujícího
+- Vyučující bude psát komentáře přímo do zdrojového kódu v rámci Pull Requestu po oznámení studenta nebo 24h před zahájením obhajoby projektu
+- Sledujte průběh opravy a případně zareagujte na podněty vyučujícího (GitHub Vám bude posílat notifikace)
 
-## Dodání opravené verze
+## Pokračování ve vývoji a odevzdání dalších verzí nebo oprave
 - Pro případné další změny a nahrávání dalších verzí projektu je potřeba znova provést `add`, `commit` a `push` 

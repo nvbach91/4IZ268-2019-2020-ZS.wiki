@@ -50,7 +50,8 @@ The following app will allow users to authenticate to your Google API project an
 
 - How to run:
   - Download the folder and open it in VS Code
-  - Run file index.html with Live Server plugin in VS Code
+  - Run file index.html with Live Server plugin in VS Code, it will open under http://localhost:5500
+  - If the URL is different, you need to put it in the Authorized JavaScript Origins in the Client ID Settings
 
 - How it works:
   - We'll use GAPI SDK to achieve these functionalities. Import https://apis.google.com/js/api.js to your HTML page.

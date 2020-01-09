@@ -41,7 +41,7 @@ This article will guide you through the process of creating a web application (H
 
 ![image](https://user-images.githubusercontent.com/20724910/72027606-f91ec480-327f-11ea-98f1-7810d885dc99.png)
 
-## Example applicaton
+## Example application
 The following app will allow users to authenticate to your Google API project and read/write data from/to a specific Google Spreadsheet.
 
 
